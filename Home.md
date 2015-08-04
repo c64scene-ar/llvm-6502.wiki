@@ -11,5 +11,6 @@ Welcome to the llvm-6502 wiki!
 
 ## Links of interest
 
+- [Creating an LLVM Backend for the Cpu0 Architecture](http://jonathan2251.github.io/lbd)
 - [Thread: [LLVMdev] MOS6502 target](https://groups.google.com/d/msg/llvm-dev/w37MfNU_Ag8/LdiDNHgjpGEJ)
 - [Thread: A GCC backend for the 6502?](http://forum.6502.org/viewtopic.php?t=1476)
